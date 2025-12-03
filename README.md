@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/providers-68-red" alt="68 Providers">
   <img src="https://img.shields.io/badge/models-1500+-red" alt="1500+ Models">
   <img src="https://img.shields.io/badge/python-3.10+-blue" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
+  <img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="AGPL-3.0 License">
 </p>
 
 ---
@@ -343,7 +343,7 @@ Access the admin dashboard at `http://localhost:8000/ui/` to:
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE) for details.
+AGPL-3.0 License - see [LICENSE](LICENSE) for details.
 
 ## 🙏 Acknowledgments
 

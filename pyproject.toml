@@ -7,7 +7,7 @@ name = "mRed Team MCP"
 version = "0.1.0"
 description = "Red Team MCP - provides configurable AI agents and multi-agent coordination"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "AGPL-3.0"}
 requires-python = ">=3.8"
 authors = [
     {name = "Red Team MCP Team", email = "team@example.com"},
@@ -19,7 +19,7 @@ keywords = ["mcp", "ai", "agents", "llm", "anthropic", "claude", "openai", "mult
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: GNU Affero General Public License v3",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
